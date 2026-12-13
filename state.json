@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797168600000,
-  "1h": 1797163200000,
+  "15m": 1797173100000,
+  "1h": 1797170400000,
   "4h": 1797148800000,
   "1d": 1797033600000,
   "1w": 1795996800000
@@ -9,12 +9,6 @@
  "sent": {
   "15m|BTCUSDT": {
    "zone": "47405.1",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ETHUSDT": {
-   "zone": "1451.89",
    "kinds": [
     "APPROACH"
    ]
@@ -31,12 +25,6 @@
     "APPROACH"
    ]
   },
-  "15m|LINKUSDT": {
-   "zone": "7.1",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|UNIUSDT": {
    "zone": "3.897",
    "kinds": [
@@ -47,14 +35,6 @@
    "zone": "88.9",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "15m|ASTERUSDT": {
-   "zone": "0.3983",
-   "kinds": [
-    "APPROACH",
-    "WAIT",
-    "ENTRY"
    ]
   },
   "15m|STXUSDT": {
@@ -71,12 +51,6 @@
   },
   "15m|SUNUSDT": {
    "zone": "0.01315",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|CRVUSDT": {
-   "zone": "0.1251",
    "kinds": [
     "APPROACH"
    ]
@@ -130,12 +104,6 @@
     "APPROACH"
    ]
   },
-  "15m|RENDERUSDT": {
-   "zone": "1.038",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|PENDLEUSDT": {
    "zone": "0.951",
    "kinds": [
@@ -143,7 +111,25 @@
    ]
   },
   "15m|JSTUSDT": {
-   "zone": "0.1539",
+   "zone": "0.15407",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XLMUSDT": {
+   "zone": "0.1223",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|TRUMPUSDT": {
+   "zone": "0.731",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRTUSDT": {
+   "zone": "0.01402",
    "kinds": [
     "APPROACH"
    ]
