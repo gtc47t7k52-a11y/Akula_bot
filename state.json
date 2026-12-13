@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797197400000,
-  "1h": 1797192000000,
+  "15m": 1797201000000,
+  "1h": 1797195600000,
   "4h": 1797177600000,
   "1d": 1797033600000,
   "1w": 1795996800000
@@ -44,14 +44,6 @@
     "APPROACH"
    ]
   },
-  "1h|SPCXBUSDT": {
-   "zone": "144.5",
-   "kinds": [
-    "SWEEP",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
   "1w|ETHUSDT": {
    "zone": "1385.05",
    "kinds": [
@@ -91,7 +83,8 @@
   "15m|ICPUSDT": {
    "zone": "1.485",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|TRXUSDT": {
@@ -106,12 +99,6 @@
     "APPROACH"
    ]
   },
-  "15m|TRUMPUSDT": {
-   "zone": "0.731",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|PAXGUSDT": {
    "zone": "3701.09",
    "kinds": [
@@ -122,7 +109,8 @@
    "zone": "0.02661",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "ENTRY"
    ]
   },
   "15m|SOLUSDT": {
@@ -145,6 +133,18 @@
   },
   "15m|JUPUSDT": {
    "zone": "0.199",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XRPUSDT": {
+   "zone": "0.7743",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PUMPUSDT": {
+   "zone": "0.002358",
    "kinds": [
     "APPROACH"
    ]
