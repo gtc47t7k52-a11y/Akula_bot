@@ -1,14 +1,14 @@
 {
  "last": {
-  "15m": 1797239700000,
-  "1h": 1797235200000,
+  "15m": 1797246900000,
+  "1h": 1797242400000,
   "4h": 1797220800000,
   "1d": 1797120000000,
   "1w": 1796601600000
  },
  "sent": {
   "1h|SUNUSDT": {
-   "zone": "0.01316",
+   "zone": "0.01317",
    "kinds": [
     "APPROACH"
    ]
@@ -41,32 +41,15 @@
   "15m|XRPUSDT": {
    "zone": "0.7743",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|SHIBUSDT": {
-   "zone": "3.27e-06",
-   "kinds": [
-    "WAIT"
-   ]
-  },
-  "15m|STXUSDT": {
-   "zone": "0.1961",
-   "kinds": [
     "APPROACH",
-    "SWEEP"
-   ]
-  },
-  "15m|LUNCUSDT": {
-   "zone": "3.779e-05",
-   "kinds": [
-    "APPROACH"
+    "WAIT"
    ]
   },
   "15m|IOTAUSDT": {
    "zone": "0.025",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ETHUSDT": {
@@ -81,26 +64,8 @@
     "APPROACH"
    ]
   },
-  "15m|TRXUSDT": {
-   "zone": "0.2773",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|LINKUSDT": {
-   "zone": "7.225",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "15m|ADAUSDT": {
    "zone": "0.1224",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|AVAXUSDT": {
-   "zone": "5.694",
    "kinds": [
     "APPROACH"
    ]
@@ -147,12 +112,6 @@
     "APPROACH"
    ]
   },
-  "15m|FRAXUSDT": {
-   "zone": "0.1675",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|FETUSDT": {
    "zone": "0.0847",
    "kinds": [
@@ -167,12 +126,6 @@
   },
   "15m|FLOKIUSDT": {
    "zone": "1.39e-05",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|JASMYUSDT": {
-   "zone": "0.00264",
    "kinds": [
     "APPROACH"
    ]
@@ -199,6 +152,18 @@
    "zone": "9.32",
    "kinds": [
     "WAIT"
+   ]
+  },
+  "15m|NEARUSDT": {
+   "zone": "2.464",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ENAUSDT": {
+   "zone": "0.1012",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
