@@ -1,41 +1,16 @@
 {
  "last": {
-  "15m": 1797209100000,
-  "1h": 1797206400000,
+  "15m": 1797215400000,
+  "1h": 1797210000000,
   "4h": 1797192000000,
   "1d": 1797120000000,
   "1w": 1796601600000
  },
  "sent": {
-  "15m|BTCUSDT": {
-   "zone": "47405.1",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|AAVEUSDT": {
-   "zone": "88.9",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|STXUSDT": {
-   "zone": "0.1961",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|SUNUSDT": {
    "zone": "0.01316",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "15m|NVDABUSDT": {
-   "zone": "127.18",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
    ]
   },
   "1h|SUNUSDT": {
@@ -56,18 +31,6 @@
     "WAIT"
    ]
   },
-  "15m|XLMUSDT": {
-   "zone": "0.1223",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ETHUSDT": {
-   "zone": "1451.89",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|TRXUSDT": {
    "zone": "0.2757",
    "kinds": [
@@ -79,7 +42,8 @@
    "kinds": [
     "APPROACH",
     "WAIT",
-    "SWEEP"
+    "SWEEP",
+    "ENTRY"
    ]
   },
   "15m|GRAMUSDT": {
@@ -88,28 +52,8 @@
     "APPROACH"
    ]
   },
-  "15m|PAXGUSDT": {
-   "zone": "3702.33",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|SENTUSDT": {
-   "zone": "0.02661",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "ENTRY"
-   ]
-  },
   "15m|SOLUSDT": {
    "zone": "56.84",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|LINKUSDT": {
-   "zone": "7.1",
    "kinds": [
     "APPROACH"
    ]
@@ -120,34 +64,47 @@
     "APPROACH"
    ]
   },
-  "15m|XRPUSDT": {
-   "zone": "0.7743",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|UNIUSDT": {
-   "zone": "3.897",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|BCHUSDT": {
-   "zone": "184.4",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|WLDUSDT": {
    "zone": "0.2041",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "ENTRY"
    ]
   },
   "1w|SKYUSDT": {
    "zone": "0.04859",
    "kinds": [
     "WAIT"
+   ]
+  },
+  "15m|XAUTUSDT": {
+   "zone": "3705.92",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "1h|JSTUSDT": {
+   "zone": "0.14997",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|ETCUSDT": {
+   "zone": "4.8",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|CAKEUSDT": {
+   "zone": "1.37",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|SENTUSDT": {
+   "zone": "0.02606",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
