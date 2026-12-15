@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797340500000,
-  "1h": 1797336000000,
+  "15m": 1797346800000,
+  "1h": 1797343200000,
   "4h": 1797321600000,
   "1d": 1797206400000,
   "1w": 1796601600000
@@ -37,17 +37,21 @@
     "SWEEP"
    ]
   },
-  "1h|JSTUSDT": {
-   "zone": "0.14997",
+  "15m|ENAUSDT": {
+   "zone": "0.0974",
    "kinds": [
-    "APPROACH",
-    "WAIT",
-    "ENTRY"
+    "APPROACH"
+   ]
+  },
+  "1h|NVDABUSDT": {
+   "zone": "121.68",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
  "universe": {
-  "ts": 1797303739.369966,
+  "ts": 1797348083.0754755,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -65,8 +69,8 @@
    "XLMUSDT",
    "BCHUSDT",
    "LTCUSDT",
-   "NEARUSDT",
    "XAUTUSDT",
+   "NEARUSDT",
    "AVAXUSDT",
    "UNIUSDT",
    "SUIUSDT",
@@ -84,8 +88,8 @@
    "ONDOUSDT",
    "ASTERUSDT",
    "DOTUSDT",
-   "MORPHOUSDT",
    "ALGOUSDT",
+   "MORPHOUSDT",
    "PUMPUSDT",
    "ICPUSDT",
    "WLDUSDT",
@@ -103,13 +107,13 @@
    "CAKEUSDT",
    "ZROUSDT",
    "BTTUSDT",
+   "STRKUSDT",
    "STXUSDT",
    "DASHUSDT",
    "ETHFIUSDT",
    "VETUSDT",
    "FILUSDT",
    "PYTHUSDT",
-   "STRKUSDT",
    "APTUSDT",
    "RAYUSDT",
    "SUNUSDT",
@@ -118,34 +122,34 @@
    "TIAUSDT",
    "FRAXUSDT",
    "BEAMUSDT",
-   "MONUSDT",
    "LUNCUSDT",
-   "NVDABUSDT",
-   "XTZUSDT",
+   "MONUSDT",
    "SEIUSDT",
-   "FETUSDT",
-   "PENGUUSDT",
+   "XTZUSDT",
    "CRVUSDT",
-   "GNOUSDT",
-   "WLFIUSDT",
+   "PENGUUSDT",
+   "FETUSDT",
    "KAIAUSDT",
-   "DCRUSDT",
+   "GNOUSDT",
    "SENTUSDT",
    "VIRTUALUSDT",
+   "WLFIUSDT",
    "BONKUSDT",
-   "PENDLEUSDT",
+   "NVDABUSDT",
+   "DCRUSDT",
    "CFXUSDT",
-   "KITEUSDT",
    "LDOUSDT",
-   "FFUSDT",
+   "PENDLEUSDT",
    "GRTUSDT",
+   "KITEUSDT",
    "OPUSDT",
+   "FFUSDT",
    "RUNEUSDT",
    "FLOKIUSDT",
    "JASMYUSDT",
    "SPCXBUSDT",
-   "XPLUSDT",
-   "ARUSDT"
+   "ARUSDT",
+   "XPLUSDT"
   ]
  }
 }
