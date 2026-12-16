@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797415200000,
-  "1h": 1797411600000,
+  "15m": 1797417900000,
+  "1h": 1797415200000,
   "4h": 1797393600000,
   "1d": 1797292800000,
   "1w": 1796601600000
@@ -38,13 +38,7 @@
    "zone": "3639",
    "kinds": [
     "APPROACH",
-    "WAIT"
-   ]
-  },
-  "1h|JSTUSDT": {
-   "zone": "0.15718",
-   "kinds": [
-    "APPROACH",
+    "WAIT",
     "SWEEP"
    ]
   },
@@ -60,14 +54,6 @@
    "zone": "147.62",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "15m|ALGOUSDT": {
-   "zone": "0.0971",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT"
    ]
   },
   "1h|SPCXBUSDT": {
@@ -86,6 +72,12 @@
    "zone": "0.2765",
    "kinds": [
     "APPROACH"
+   ]
+  },
+  "15m|CFXUSDT": {
+   "zone": "0.03007",
+   "kinds": [
+    "WAIT"
    ]
   }
  },
