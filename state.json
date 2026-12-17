@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797529500000,
+  "15m": 1797532200000,
   "1h": 1797526800000,
   "4h": 1797508800000,
   "1d": 1797379200000,
@@ -51,7 +51,7 @@
    ]
   },
   "15m|GRTUSDT": {
-   "zone": "0.0142",
+   "zone": "0.01423",
    "kinds": [
     "APPROACH"
    ]
@@ -86,10 +86,58 @@
     "APPROACH"
    ]
   },
-  "15m|JASMYUSDT": {
-   "zone": "0.00281",
+  "15m|SOLUSDT": {
+   "zone": "56.88",
    "kinds": [
-    "ENTRY"
+    "APPROACH"
+   ]
+  },
+  "15m|LINKUSDT": {
+   "zone": "7.473",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ADAUSDT": {
+   "zone": "0.1271",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|HBARUSDT": {
+   "zone": "0.04673",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SHIBUSDT": {
+   "zone": "3.2e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CAKEUSDT": {
+   "zone": "1.407",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|VETUSDT": {
+   "zone": "0.003913",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AEROUSDT": {
+   "zone": "0.336",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ENSUSDT": {
+   "zone": "2.92",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
