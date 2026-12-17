@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1797505200000,
-  "1h": 1797501600000,
-  "4h": 1797480000000,
+  "15m": 1797507900000,
+  "1h": 1797505200000,
+  "4h": 1797494400000,
   "1d": 1797379200000,
   "1w": 1796601600000
  },
@@ -25,21 +25,6 @@
     "WAIT"
    ]
   },
-  "1h|TRXUSDT": {
-   "zone": "0.2789",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
-  "15m|PENGUUSDT": {
-   "zone": "0.003212",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|RUNEUSDT": {
    "zone": "0.43",
    "kinds": [
@@ -52,14 +37,8 @@
     "APPROACH"
    ]
   },
-  "15m|RAYUSDT": {
-   "zone": "1.1328",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|LINKUSDT": {
-   "zone": "7.385",
+   "zone": "7.419",
    "kinds": [
     "APPROACH"
    ]
@@ -76,44 +55,92 @@
     "APPROACH"
    ]
   },
-  "15m|INJUSDT": {
-   "zone": "4.867",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|SEIUSDT": {
-   "zone": "0.02977",
+   "zone": "0.02992",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|OPUSDT": {
-   "zone": "0.064",
+   "zone": "0.0643",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|ARUSDT": {
-   "zone": "1.868",
+   "zone": "1.867",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|DASHUSDT": {
-   "zone": "27.51",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|CRVUSDT": {
-   "zone": "0.1278",
+   "zone": "27.66",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|VIRTUALUSDT": {
-   "zone": "0.2644",
+   "zone": "0.265",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ZECUSDT": {
+   "zone": "656.6",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|BCHUSDT": {
+   "zone": "182.7",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|UNIUSDT": {
+   "zone": "3.952",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|JSTUSDT": {
+   "zone": "0.16033",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SKYUSDT": {
+   "zone": "0.04308",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|POLUSDT": {
+   "zone": "0.05895",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|JUPUSDT": {
+   "zone": "0.1915",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ETHFIUSDT": {
+   "zone": "0.3629",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|APTUSDT": {
+   "zone": "0.3326",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|NVDABUSDT": {
+   "zone": "127.1",
    "kinds": [
     "APPROACH"
    ]
