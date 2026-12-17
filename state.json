@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1797519600000,
-  "1h": 1797516000000,
-  "4h": 1797494400000,
+  "15m": 1797522300000,
+  "1h": 1797519600000,
+  "4h": 1797508800000,
   "1d": 1797379200000,
   "1w": 1796601600000
  },
@@ -30,20 +30,20 @@
    "kinds": [
     "APPROACH",
     "SWEEP",
-    "ENTRY"
+    "ENTRY",
+    "WAIT"
    ]
   },
   "15m|BCHUSDT": {
-   "zone": "182.7",
+   "zone": "183",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|JSTUSDT": {
-   "zone": "0.16134",
+   "zone": "0.16107",
    "kinds": [
-    "APPROACH",
-    "WAIT"
+    "APPROACH"
    ]
   },
   "15m|SKYUSDT": {
@@ -53,19 +53,251 @@
     "ENTRY"
    ]
   },
-  "15m|NVDABUSDT": {
-   "zone": "129.07",
-   "kinds": [
-    "APPROACH",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
   "1h|TRXUSDT": {
    "zone": "0.2789",
    "kinds": [
     "WAIT",
     "ENTRY"
+   ]
+  },
+  "15m|BTCUSDT": {
+   "zone": "45148.5",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XRPUSDT": {
+   "zone": "0.7553",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SOLUSDT": {
+   "zone": "56.57",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ZECUSDT": {
+   "zone": "659.2",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|LINKUSDT": {
+   "zone": "7.441",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XLMUSDT": {
+   "zone": "0.1186",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|AVAXUSDT": {
+   "zone": "5.915",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|UNIUSDT": {
+   "zone": "3.981",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SUIUSDT": {
+   "zone": "0.5556",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|HBARUSDT": {
+   "zone": "0.04611",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SHIBUSDT": {
+   "zone": "3.17e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|TAOUSDT": {
+   "zone": "157.3",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AAVEUSDT": {
+   "zone": "91.6",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|DOTUSDT": {
+   "zone": "0.567",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ETCUSDT": {
+   "zone": "4.63",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ARBUSDT": {
+   "zone": "0.103",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|POLUSDT": {
+   "zone": "0.05859",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|JUPUSDT": {
+   "zone": "0.1941",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|NEXOUSDT": {
+   "zone": "0.525",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|INJUSDT": {
+   "zone": "4.942",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CAKEUSDT": {
+   "zone": "1.396",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ETHFIUSDT": {
+   "zone": "0.3644",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|DASHUSDT": {
+   "zone": "27.68",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|VETUSDT": {
+   "zone": "0.003886",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PYTHUSDT": {
+   "zone": "0.0408",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RAYUSDT": {
+   "zone": "1.1507",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AEROUSDT": {
+   "zone": "0.3338",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|TIAUSDT": {
+   "zone": "0.2411",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PENGUUSDT": {
+   "zone": "0.003228",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|LUNCUSDT": {
+   "zone": "3.662e-05",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CRVUSDT": {
+   "zone": "0.1288",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SEIUSDT": {
+   "zone": "0.03006",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|FETUSDT": {
+   "zone": "0.0873",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XTZUSDT": {
+   "zone": "0.1778",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|VIRTUALUSDT": {
+   "zone": "0.266",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRTUSDT": {
+   "zone": "0.0142",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|OPUSDT": {
+   "zone": "0.0647",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RUNEUSDT": {
+   "zone": "0.437",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ARUSDT": {
+   "zone": "1.887",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ENSUSDT": {
+   "zone": "2.88",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
