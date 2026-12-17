@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797543900000,
+  "15m": 1797546600000,
   "1h": 1797541200000,
   "4h": 1797523200000,
   "1d": 1797379200000,
@@ -52,7 +52,8 @@
   "15m|CAKEUSDT": {
    "zone": "1.407",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|VETUSDT": {
@@ -64,13 +65,15 @@
   "15m|ONDOUSDT": {
    "zone": "0.2099",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|FETUSDT": {
    "zone": "0.091",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|DOGEUSDT": {
@@ -88,7 +91,8 @@
   "15m|SHIBUSDT": {
    "zone": "3.25e-06",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|JUPUSDT": {
@@ -100,7 +104,8 @@
   "15m|POLUSDT": {
    "zone": "0.06039",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|DASHUSDT": {
@@ -121,12 +126,6 @@
     "WAIT"
    ]
   },
-  "15m|ENSUSDT": {
-   "zone": "2.96",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|SOLUSDT": {
    "zone": "56.88",
    "kinds": [
@@ -136,7 +135,8 @@
   "15m|QNTUSDT": {
    "zone": "118.3",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|NIGHTUSDT": {
@@ -165,6 +165,78 @@
   },
   "1h|JSTUSDT": {
    "zone": "0.1582",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ETHUSDT": {
+   "zone": "1452.02",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|LINKUSDT": {
+   "zone": "7.473",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ADAUSDT": {
+   "zone": "0.1271",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SUIUSDT": {
+   "zone": "0.5632",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ICPUSDT": {
+   "zone": "1.453",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RENDERUSDT": {
+   "zone": "1.037",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ATOMUSDT": {
+   "zone": "0.942",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|币安人生USDT": {
+   "zone": "0.4779",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|TIAUSDT": {
+   "zone": "0.2434",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|NVDABUSDT": {
+   "zone": "135.56",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|BONKUSDT": {
+   "zone": "1.92e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RUNEUSDT": {
+   "zone": "0.437",
    "kinds": [
     "APPROACH"
    ]
