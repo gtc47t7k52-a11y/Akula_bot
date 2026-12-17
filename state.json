@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797546600000,
-  "1h": 1797541200000,
+  "15m": 1797548400000,
+  "1h": 1797544800000,
   "4h": 1797523200000,
   "1d": 1797379200000,
   "1w": 1796601600000
@@ -28,7 +28,8 @@
   "15m|BCHUSDT": {
    "zone": "183",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|NEXOUSDT": {
@@ -83,7 +84,7 @@
    ]
   },
   "15m|HBARUSDT": {
-   "zone": "0.04722",
+   "zone": "0.04747",
    "kinds": [
     "APPROACH"
    ]
@@ -120,29 +121,16 @@
     "APPROACH"
    ]
   },
-  "15m|IOTAUSDT": {
-   "zone": "0.0261",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "15m|SOLUSDT": {
    "zone": "56.88",
    "kinds": [
     "APPROACH"
    ]
   },
-  "15m|QNTUSDT": {
-   "zone": "118.3",
-   "kinds": [
-    "APPROACH",
-    "SWEEP"
-   ]
-  },
   "15m|NIGHTUSDT": {
-   "zone": "0.03495",
+   "zone": "0.03532",
    "kinds": [
-    "APPROACH"
+    "SWEEP"
    ]
   },
   "15m|CRVUSDT": {
@@ -164,7 +152,7 @@
    ]
   },
   "1h|JSTUSDT": {
-   "zone": "0.1582",
+   "zone": "0.16033",
    "kinds": [
     "APPROACH"
    ]
@@ -208,7 +196,8 @@
   "15m|ATOMUSDT": {
    "zone": "0.942",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|币安人生USDT": {
@@ -226,7 +215,8 @@
   "15m|NVDABUSDT": {
    "zone": "135.56",
    "kinds": [
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "15m|BONKUSDT": {
@@ -237,6 +227,54 @@
   },
   "15m|RUNEUSDT": {
    "zone": "0.437",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XRPUSDT": {
+   "zone": "0.7744",
+   "kinds": [
+    "ENTRY"
+   ]
+  },
+  "15m|ZECUSDT": {
+   "zone": "655.4",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ENAUSDT": {
+   "zone": "0.1162",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AAVEUSDT": {
+   "zone": "91.6",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PUMPUSDT": {
+   "zone": "0.00251",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RAYUSDT": {
+   "zone": "1.2078",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AEROUSDT": {
+   "zone": "0.3493",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ARUSDT": {
+   "zone": "1.9",
    "kinds": [
     "APPROACH"
    ]
