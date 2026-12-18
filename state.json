@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797608700000,
+  "15m": 1797610500000,
   "1h": 1797606000000,
   "4h": 1797595200000,
   "1d": 1797465600000,
@@ -43,23 +43,10 @@
     "APPROACH"
    ]
   },
-  "15m|SPCXBUSDT": {
-   "zone": "150.41",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
   "1h|IOTAUSDT": {
    "zone": "0.0233",
    "kinds": [
     "WAIT"
-   ]
-  },
-  "15m|PUMPUSDT": {
-   "zone": "0.002593",
-   "kinds": [
-    "APPROACH"
    ]
   },
   "1h|SPCXBUSDT": {
