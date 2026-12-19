@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797644700000,
+  "15m": 1797647400000,
   "1h": 1797642000000,
   "4h": 1797624000000,
   "1d": 1797552000000,
@@ -56,12 +56,6 @@
     "APPROACH"
    ]
   },
-  "15m|RENDERUSDT": {
-   "zone": "1.053",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|ETHFIUSDT": {
    "zone": "0.3821",
    "kinds": [
@@ -76,6 +70,12 @@
   },
   "15m|NVDABUSDT": {
    "zone": "140.58",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|HYPEUSDT": {
+   "zone": "65.9",
    "kinds": [
     "APPROACH"
    ]
