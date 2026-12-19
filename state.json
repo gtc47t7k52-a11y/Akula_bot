@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797699600000,
+  "15m": 1797701400000,
   "1h": 1797696000000,
   "4h": 1797681600000,
   "1d": 1797552000000,
@@ -34,7 +34,8 @@
   "15m|NVDABUSDT": {
    "zone": "140.58",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|SPCXBUSDT": {
@@ -43,54 +44,55 @@
     "APPROACH"
    ]
   },
-  "15m|XRPUSDT": {
-   "zone": "0.7891",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|ICPUSDT": {
    "zone": "1.525",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|BTCUSDT": {
    "zone": "46661",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|BNBUSDT": {
    "zone": "449.1",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|AVAXUSDT": {
    "zone": "6.112",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|ATOMUSDT": {
    "zone": "0.985",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|SEIUSDT": {
    "zone": "0.03108",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ENSUSDT": {
    "zone": "3.06",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|PENGUUSDT": {
@@ -122,7 +124,8 @@
   "15m|TAOUSDT": {
    "zone": "178.2",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|SEIUSDT": {
@@ -166,20 +169,23 @@
   "15m|SOLUSDT": {
    "zone": "59.79",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ENAUSDT": {
    "zone": "0.1242",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ASTERUSDT": {
    "zone": "0.4066",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|CRCLBUSDT": {
@@ -190,6 +196,36 @@
   },
   "1h|XTZUSDT": {
    "zone": "0.1895",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|UNIUSDT": {
+   "zone": "4.423",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|PEPEUSDT": {
+   "zone": "4.07e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|LDOUSDT": {
+   "zone": "0.2193",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PENDLEUSDT": {
+   "zone": "0.935",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|ARUSDT": {
+   "zone": "2.128",
    "kinds": [
     "APPROACH"
    ]
