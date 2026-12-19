@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797713100000,
+  "15m": 1797714900000,
   "1h": 1797710400000,
   "4h": 1797696000000,
   "1d": 1797552000000,
@@ -117,14 +117,6 @@
     "ENTRY"
    ]
   },
-  "15m|VETUSDT": {
-   "zone": "0.004415",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "ENTRY"
-   ]
-  },
   "1h|DOGEUSDT": {
    "zone": "0.04918",
    "kinds": [
@@ -137,12 +129,6 @@
     "SWEEP",
     "APPROACH",
     "WAIT"
-   ]
-  },
-  "15m|INJUSDT": {
-   "zone": "5.005",
-   "kinds": [
-    "APPROACH"
    ]
   },
   "15m|PEPEUSDT": {
