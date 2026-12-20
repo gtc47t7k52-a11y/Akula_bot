@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1797737400000,
-  "1h": 1797732000000,
-  "4h": 1797710400000,
+  "15m": 1797739200000,
+  "1h": 1797735600000,
+  "4h": 1797724800000,
   "1d": 1797638400000,
   "1w": 1796601600000
  },
@@ -63,27 +63,23 @@
   "1h|SPCXBUSDT": {
    "zone": "155.97",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|TRXUSDT": {
    "zone": "0.2827",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "1h|DOGEUSDT": {
    "zone": "0.04918",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "1h|JSTUSDT": {
-   "zone": "0.15787",
-   "kinds": [
     "APPROACH",
-    "SWEEP"
+    "WAIT"
    ]
   },
   "1d|NIGHTUSDT": {
@@ -102,15 +98,8 @@
   "1h|LTCUSDT": {
    "zone": "42.71",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|PUMPUSDT": {
-   "zone": "0.002885",
-   "kinds": [
     "APPROACH",
-    "SWEEP",
-    "WAIT"
+    "SWEEP"
    ]
   },
   "15m|RENDERUSDT": {
@@ -170,21 +159,23 @@
    ]
   },
   "1h|UNIUSDT": {
-   "zone": "4.412",
+   "zone": "4.423",
    "kinds": [
-    "APPROACH"
+    "WAIT"
    ]
   },
   "1h|RENDERUSDT": {
    "zone": "1.072",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|DASHUSDT": {
    "zone": "28.83",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|HYPEUSDT": {
@@ -237,6 +228,18 @@
   },
   "15m|币安人生USDT": {
    "zone": "0.4758",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SPCXBUSDT": {
+   "zone": "155.97",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "1h|BONKUSDT": {
+   "zone": "2.01e-06",
    "kinds": [
     "APPROACH"
    ]
