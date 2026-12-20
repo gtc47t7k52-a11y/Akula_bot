@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797730200000,
-  "1h": 1797724800000,
+  "15m": 1797732000000,
+  "1h": 1797728400000,
   "4h": 1797710400000,
   "1d": 1797638400000,
   "1w": 1796601600000
@@ -51,37 +51,10 @@
     "WAIT"
    ]
   },
-  "1h|SEIUSDT": {
-   "zone": "0.03108",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
   "15m|TRXUSDT": {
    "zone": "0.2827",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "1h|ALGOUSDT": {
-   "zone": "0.104",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
-  "1h|XTZUSDT": {
-   "zone": "0.1895",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT",
-    "ENTRY"
    ]
   },
   "1h|PEPEUSDT": {
@@ -96,13 +69,6 @@
    "zone": "0.02705",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "1h|AVAXUSDT": {
-   "zone": "6.112",
-   "kinds": [
-    "WAIT",
-    "ENTRY"
    ]
   },
   "1h|SPCXBUSDT": {
@@ -121,13 +87,6 @@
    "zone": "0.15787",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "15m|STXUSDT": {
-   "zone": "0.1985",
-   "kinds": [
-    "APPROACH",
-    "SWEEP"
    ]
   },
   "1h|TRXUSDT": {
@@ -169,7 +128,8 @@
   "15m|PUMPUSDT": {
    "zone": "0.002885",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|RENDERUSDT": {
@@ -186,6 +146,66 @@
   },
   "15m|PYTHUSDT": {
    "zone": "0.04435",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|MORPHOUSDT": {
+   "zone": "1.692",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|INJUSDT": {
+   "zone": "5.01",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AEROUSDT": {
+   "zone": "0.4111",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|BONKUSDT": {
+   "zone": "2.01e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PENDLEUSDT": {
+   "zone": "0.927",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRTUSDT": {
+   "zone": "0.01428",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CRCLBUSDT": {
+   "zone": "45.86",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|UNIUSDT": {
+   "zone": "4.412",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|RENDERUSDT": {
+   "zone": "1.072",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|DASHUSDT": {
+   "zone": "28.83",
    "kinds": [
     "APPROACH"
    ]
