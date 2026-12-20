@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797727500000,
+  "15m": 1797730200000,
   "1h": 1797724800000,
   "4h": 1797710400000,
   "1d": 1797638400000,
@@ -126,7 +126,8 @@
   "15m|STXUSDT": {
    "zone": "0.1985",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|TRXUSDT": {
@@ -161,6 +162,30 @@
   },
   "1h|LTCUSDT": {
    "zone": "42.71",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PUMPUSDT": {
+   "zone": "0.002885",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RENDERUSDT": {
+   "zone": "1.072",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|DASHUSDT": {
+   "zone": "29.3",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|PYTHUSDT": {
+   "zone": "0.04435",
    "kinds": [
     "APPROACH"
    ]
