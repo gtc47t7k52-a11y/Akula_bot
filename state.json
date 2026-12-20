@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797789600000,
-  "1h": 1797786000000,
+  "15m": 1797792300000,
+  "1h": 1797789600000,
   "4h": 1797768000000,
   "1d": 1797638400000,
   "1w": 1796601600000
@@ -51,12 +51,6 @@
     "APPROACH"
    ]
   },
-  "15m|CRCLBUSDT": {
-   "zone": "45.86",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|DOGEUSDT": {
    "zone": "0.04893",
    "kinds": [
@@ -74,7 +68,8 @@
    "zone": "122.14",
    "kinds": [
     "APPROACH",
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "15m|GRTUSDT": {
@@ -92,7 +87,8 @@
   "1h|AAVEUSDT": {
    "zone": "94.26",
    "kinds": [
-    "WAIT"
+    "WAIT",
+    "APPROACH"
    ]
   },
   "1h|PUMPUSDT": {
@@ -144,17 +140,12 @@
    "zone": "0.112",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "ENTRY"
    ]
   },
   "15m|币安人生USDT": {
    "zone": "0.4826",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "1h|RUNEUSDT": {
-   "zone": "0.448",
    "kinds": [
     "APPROACH"
    ]
@@ -180,17 +171,12 @@
   "1h|ARBUSDT": {
    "zone": "0.112",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|RAYUSDT": {
    "zone": "1.2682",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|SOLUSDT": {
-   "zone": "58.89",
    "kinds": [
     "APPROACH"
    ]
@@ -207,15 +193,15 @@
     "APPROACH"
    ]
   },
-  "15m|RUNEUSDT": {
-   "zone": "0.448",
+  "1h|VIRTUALUSDT": {
+   "zone": "0.3065",
    "kinds": [
-    "APPROACH"
+    "WAIT"
    ]
   }
  },
  "universe": {
-  "ts": 1797747797.2431495,
+  "ts": 1797793690.7461183,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -250,19 +236,19 @@
    "JSTUSDT",
    "MORPHOUSDT",
    "SKYUSDT",
-   "ONDOUSDT",
-   "ASTERUSDT",
-   "DOTUSDT",
-   "PUMPUSDT",
-   "WLDUSDT",
    "ALGOUSDT",
+   "DOTUSDT",
+   "ASTERUSDT",
+   "PUMPUSDT",
+   "ONDOUSDT",
+   "WLDUSDT",
    "ICPUSDT",
-   "ARBUSDT",
    "ETCUSDT",
-   "JUPUSDT",
-   "LITUSDT",
+   "ARBUSDT",
    "NIGHTUSDT",
+   "JUPUSDT",
    "POLUSDT",
+   "LITUSDT",
    "RENDERUSDT",
    "ATOMUSDT",
    "NEXOUSDT",
@@ -270,9 +256,9 @@
    "INJUSDT",
    "币安人生USDT",
    "ZROUSDT",
+   "STRKUSDT",
    "VETUSDT",
    "FILUSDT",
-   "STRKUSDT",
    "ETHFIUSDT",
    "DASHUSDT",
    "STXUSDT",
@@ -284,39 +270,38 @@
    "TRUMPUSDT",
    "TIAUSDT",
    "SUNUSDT",
-   "MONUSDT",
    "FRAXUSDT",
+   "LUNCUSDT",
    "CRVUSDT",
+   "MONUSDT",
    "PENGUUSDT",
-   "VIRTUALUSDT",
    "SEIUSDT",
    "XTZUSDT",
-   "LUNCUSDT",
+   "VIRTUALUSDT",
    "BEAMUSDT",
-   "GNOUSDT",
-   "SENTUSDT",
    "FETUSDT",
-   "FFUSDT",
+   "GNOUSDT",
    "NVDABUSDT",
-   "LDOUSDT",
+   "SENTUSDT",
    "WLFIUSDT",
-   "KAIAUSDT",
+   "LDOUSDT",
+   "FFUSDT",
    "BONKUSDT",
+   "KAIAUSDT",
    "PENDLEUSDT",
    "GRTUSDT",
-   "FLOKIUSDT",
    "CFXUSDT",
-   "KITEUSDT",
+   "FLOKIUSDT",
    "RUNEUSDT",
+   "KITEUSDT",
    "ARUSDT",
    "OPUSDT",
    "JASMYUSDT",
    "DCRUSDT",
-   "XPLUSDT",
    "ENSUSDT",
+   "XPLUSDT",
    "SPCXBUSDT",
-   "CRCLBUSDT",
-   "IOTAUSDT"
+   "CRCLBUSDT"
   ]
  }
 }
