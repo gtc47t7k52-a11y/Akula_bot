@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1797734700000,
+  "15m": 1797737400000,
   "1h": 1797732000000,
   "4h": 1797710400000,
   "1d": 1797638400000,
@@ -31,12 +31,6 @@
     "APPROACH"
    ]
   },
-  "15m|SPCXBUSDT": {
-   "zone": "155.97",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|BTCUSDT": {
    "zone": "46661",
    "kinds": [
@@ -48,7 +42,8 @@
    "zone": "449.1",
    "kinds": [
     "APPROACH",
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "1h|PEPEUSDT": {
@@ -100,7 +95,8 @@
   "15m|LTCUSDT": {
    "zone": "42.71",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|LTCUSDT": {
@@ -120,20 +116,15 @@
   "15m|RENDERUSDT": {
    "zone": "1.072",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|DASHUSDT": {
-   "zone": "29.3",
-   "kinds": [
-    "SWEEP",
-    "WAIT"
+    "APPROACH",
+    "ENTRY"
    ]
   },
   "15m|PYTHUSDT": {
    "zone": "0.04435",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "ENTRY"
    ]
   },
   "15m|MORPHOUSDT": {
@@ -208,12 +199,6 @@
     "APPROACH"
    ]
   },
-  "15m|STXUSDT": {
-   "zone": "0.1985",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "1h|AAVEUSDT": {
    "zone": "94.26",
    "kinds": [
@@ -240,6 +225,18 @@
   },
   "1h|GRTUSDT": {
    "zone": "0.01428",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|JSTUSDT": {
+   "zone": "0.15787",
+   "kinds": [
+    "ENTRY"
+   ]
+  },
+  "15m|币安人生USDT": {
+   "zone": "0.4758",
    "kinds": [
     "APPROACH"
    ]
