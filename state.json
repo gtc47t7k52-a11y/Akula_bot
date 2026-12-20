@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797739200000,
-  "1h": 1797735600000,
+  "15m": 1797741900000,
+  "1h": 1797739200000,
   "4h": 1797724800000,
   "1d": 1797638400000,
   "1w": 1796601600000
@@ -31,21 +31,6 @@
     "APPROACH"
    ]
   },
-  "15m|BTCUSDT": {
-   "zone": "46661",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|BNBUSDT": {
-   "zone": "449.1",
-   "kinds": [
-    "APPROACH",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
   "1h|PEPEUSDT": {
    "zone": "4.07e-06",
    "kinds": [
@@ -58,13 +43,6 @@
    "zone": "0.02705",
    "kinds": [
     "APPROACH"
-   ]
-  },
-  "1h|SPCXBUSDT": {
-   "zone": "155.97",
-   "kinds": [
-    "APPROACH",
-    "SWEEP"
    ]
   },
   "1h|TRXUSDT": {
@@ -88,18 +66,12 @@
     "ENTRY"
    ]
   },
-  "15m|LTCUSDT": {
-   "zone": "42.71",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
   "1h|LTCUSDT": {
    "zone": "42.71",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|RENDERUSDT": {
@@ -113,7 +85,8 @@
    "zone": "0.04435",
    "kinds": [
     "APPROACH",
-    "ENTRY"
+    "ENTRY",
+    "WAIT"
    ]
   },
   "15m|MORPHOUSDT": {
@@ -131,7 +104,8 @@
   "15m|AEROUSDT": {
    "zone": "0.4111",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|BONKUSDT": {
@@ -159,7 +133,7 @@
    ]
   },
   "1h|UNIUSDT": {
-   "zone": "4.423",
+   "zone": "4.412",
    "kinds": [
     "WAIT"
    ]
@@ -220,18 +194,6 @@
     "APPROACH"
    ]
   },
-  "15m|JSTUSDT": {
-   "zone": "0.15787",
-   "kinds": [
-    "ENTRY"
-   ]
-  },
-  "15m|币安人生USDT": {
-   "zone": "0.4758",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|SPCXBUSDT": {
    "zone": "155.97",
    "kinds": [
@@ -240,6 +202,30 @@
   },
   "1h|BONKUSDT": {
    "zone": "2.01e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XPLUSDT": {
+   "zone": "0.02537",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|HYPEUSDT": {
+   "zone": "65.17",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|MORPHOUSDT": {
+   "zone": "1.692",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PYTHUSDT": {
+   "zone": "0.04343",
    "kinds": [
     "APPROACH"
    ]
