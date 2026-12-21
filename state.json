@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797839100000,
-  "1h": 1797836400000,
+  "15m": 1797842700000,
+  "1h": 1797840000000,
   "4h": 1797825600000,
   "1d": 1797724800000,
   "1w": 1797206400000
@@ -31,13 +31,6 @@
     "ENTRY"
    ]
   },
-  "1h|RUNEUSDT": {
-   "zone": "0.448",
-   "kinds": [
-    "APPROACH",
-    "SWEEP"
-   ]
-  },
   "1w|ETHUSDT": {
    "zone": "1385.05",
    "kinds": [
@@ -50,16 +43,11 @@
     "WAIT"
    ]
   },
-  "15m|LTCUSDT": {
-   "zone": "42.31",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "1h|LTCUSDT": {
    "zone": "42.31",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|FETUSDT": {
@@ -75,14 +63,21 @@
     "WAIT"
    ]
   },
-  "15m|HYPEUSDT": {
+  "1h|HYPEUSDT": {
    "zone": "66.12",
+   "kinds": [
+    "APPROACH",
+    "SWEEP"
+   ]
+  },
+  "15m|币安人生USDT": {
+   "zone": "0.4818",
    "kinds": [
     "APPROACH"
    ]
   },
-  "1h|HYPEUSDT": {
-   "zone": "66.12",
+  "1h|LINKUSDT": {
+   "zone": "7.677",
    "kinds": [
     "APPROACH"
    ]
