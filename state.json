@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797858900000,
-  "1h": 1797854400000,
+  "15m": 1797862500000,
+  "1h": 1797858000000,
   "4h": 1797840000000,
   "1d": 1797724800000,
   "1w": 1797206400000
@@ -43,14 +43,6 @@
     "WAIT"
    ]
   },
-  "1h|LTCUSDT": {
-   "zone": "42.31",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT"
-   ]
-  },
   "1h|FETUSDT": {
    "zone": "0.0783",
    "kinds": [
@@ -75,17 +67,32 @@
   "1h|FLOKIUSDT": {
    "zone": "1.509e-05",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|VETUSDT": {
    "zone": "0.004377",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|XTZUSDT": {
    "zone": "0.1835",
+   "kinds": [
+    "APPROACH",
+    "SWEEP"
+   ]
+  },
+  "15m|币安人生USDT": {
+   "zone": "0.4949",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|GNOUSDT": {
+   "zone": "64.22",
    "kinds": [
     "APPROACH"
    ]
