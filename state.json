@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797826500000,
-  "1h": 1797822000000,
+  "15m": 1797830100000,
+  "1h": 1797825600000,
   "4h": 1797811200000,
   "1d": 1797724800000,
   "1w": 1797206400000
@@ -119,22 +119,6 @@
     "APPROACH"
    ]
   },
-  "15m|XAUTUSDT": {
-   "zone": "3635.02",
-   "kinds": [
-    "APPROACH",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
-  "15m|PAXGUSDT": {
-   "zone": "3628.27",
-   "kinds": [
-    "APPROACH",
-    "WAIT",
-    "ENTRY"
-   ]
-  },
   "1h|ENAUSDT": {
    "zone": "0.1241",
    "kinds": [
@@ -157,6 +141,13 @@
   },
   "15m|ALGOUSDT": {
    "zone": "0.1059",
+   "kinds": [
+    "APPROACH",
+    "WAIT"
+   ]
+  },
+  "15m|HYPEUSDT": {
+   "zone": "66.12",
    "kinds": [
     "APPROACH"
    ]
