@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797862500000,
-  "1h": 1797858000000,
+  "15m": 1797865200000,
+  "1h": 1797861600000,
   "4h": 1797840000000,
   "1d": 1797724800000,
   "1w": 1797206400000
@@ -55,7 +55,8 @@
   "1h|LINKUSDT": {
    "zone": "7.677",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|KAIAUSDT": {
@@ -82,17 +83,12 @@
    "zone": "0.1835",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
-  "15m|币安人生USDT": {
-   "zone": "0.4949",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "1h|GNOUSDT": {
-   "zone": "64.22",
+  "1h|NVDABUSDT": {
+   "zone": "138.55",
    "kinds": [
     "APPROACH"
    ]
