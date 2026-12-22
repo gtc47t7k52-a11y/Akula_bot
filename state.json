@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1797916500000,
-  "1h": 1797912000000,
+  "15m": 1797919200000,
+  "1h": 1797915600000,
   "4h": 1797897600000,
   "1d": 1797811200000,
   "1w": 1797206400000
@@ -48,17 +48,42 @@
    "kinds": [
     "APPROACH",
     "WAIT",
-    "ENTRY"
+    "ENTRY",
+    "SWEEP"
    ]
   },
   "15m|JSTUSDT": {
-   "zone": "0.1593",
+   "zone": "0.16081",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|DCRUSDT": {
    "zone": "7.28",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|NIGHTUSDT": {
+   "zone": "0.03801",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|币安人生USDT": {
+   "zone": "0.5057",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|FILUSDT": {
+   "zone": "0.4193",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|CRCLBUSDT": {
+   "zone": "45.1",
    "kinds": [
     "APPROACH"
    ]
