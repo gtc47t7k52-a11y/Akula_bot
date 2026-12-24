@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1798138800000,
-  "1h": 1798135200000,
-  "4h": 1798113600000,
+  "15m": 1798141500000,
+  "1h": 1798138800000,
+  "4h": 1798128000000,
   "1d": 1797984000000,
   "1w": 1797206400000
  },
@@ -42,13 +42,8 @@
    "kinds": [
     "SWEEP",
     "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|SUNUSDT": {
-   "zone": "0.0131",
-   "kinds": [
-    "APPROACH"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "1h|TRXUSDT": {
@@ -65,51 +60,11 @@
     "WAIT"
    ]
   },
-  "15m|HYPEUSDT": {
-   "zone": "68.73",
-   "kinds": [
-    "WAIT"
-   ]
-  },
-  "15m|CAKEUSDT": {
-   "zone": "1.477",
-   "kinds": [
-    "WAIT"
-   ]
-  },
-  "15m|APTUSDT": {
-   "zone": "0.3564",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
   "15m|KAIAUSDT": {
    "zone": "0.02675",
    "kinds": [
     "APPROACH",
     "SWEEP",
-    "WAIT"
-   ]
-  },
-  "15m|BTCUSDT": {
-   "zone": "49062.5",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|PENGUUSDT": {
-   "zone": "0.003382",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|OPUSDT": {
-   "zone": "0.0657",
-   "kinds": [
-    "APPROACH",
     "WAIT"
    ]
   },
@@ -125,19 +80,6 @@
     "APPROACH"
    ]
   },
-  "15m|ASTERUSDT": {
-   "zone": "0.3929",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ONDOUSDT": {
-   "zone": "0.1634",
-   "kinds": [
-    "SWEEP",
-    "WAIT"
-   ]
-  },
   "15m|POLUSDT": {
    "zone": "0.05551",
    "kinds": [
@@ -148,19 +90,13 @@
    "zone": "0.004452",
    "kinds": [
     "APPROACH",
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "15m|TRUMPUSDT": {
    "zone": "0.748",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|MONUSDT": {
-   "zone": "0.00877",
-   "kinds": [
-    "SWEEP",
     "APPROACH"
    ]
   },
@@ -183,22 +119,22 @@
     "APPROACH"
    ]
   },
-  "15m|STRKUSDT": {
-   "zone": "0.06608",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "1h|PUMPUSDT": {
    "zone": "0.002957",
    "kinds": [
     "APPROACH"
    ]
   },
-  "1h|SUNUSDT": {
-   "zone": "0.0131",
+  "15m|NEXOUSDT": {
+   "zone": "0.506",
    "kinds": [
     "APPROACH"
+   ]
+  },
+  "15m|XTZUSDT": {
+   "zone": "0.1925",
+   "kinds": [
+    "WAIT"
    ]
   }
  },
