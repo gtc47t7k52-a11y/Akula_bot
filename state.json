@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798083900000,
+  "15m": 1798086600000,
   "1h": 1798081200000,
   "4h": 1798070400000,
   "1d": 1797984000000,
@@ -60,7 +60,8 @@
    "zone": "0.0615",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|ICPUSDT": {
@@ -82,13 +83,19 @@
    ]
   },
   "15m|XAUTUSDT": {
-   "zone": "3557.19",
+   "zone": "3592.93",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|PAXGUSDT": {
-   "zone": "3553.12",
+   "zone": "3586.5",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|VIRTUALUSDT": {
+   "zone": "0.3056",
    "kinds": [
     "APPROACH"
    ]
