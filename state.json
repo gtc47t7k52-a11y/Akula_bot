@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798149600000,
+  "15m": 1798151400000,
   "1h": 1798146000000,
   "4h": 1798128000000,
   "1d": 1797984000000,
@@ -52,12 +52,6 @@
     "APPROACH"
    ]
   },
-  "15m|CFXUSDT": {
-   "zone": "0.02917",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|SUNUSDT": {
    "zone": "0.0131",
    "kinds": [
@@ -70,21 +64,15 @@
     "APPROACH"
    ]
   },
-  "15m|NEXOUSDT": {
-   "zone": "0.506",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|VETUSDT": {
-   "zone": "0.004444",
+  "15m|SPCXBUSDT": {
+   "zone": "152.27",
    "kinds": [
     "APPROACH"
    ]
   }
  },
  "universe": {
-  "ts": 1798108430.1923287,
+  "ts": 1798153230.3884444,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -119,62 +107,62 @@
    "JSTUSDT",
    "MORPHOUSDT",
    "PUMPUSDT",
-   "SKYUSDT",
    "ASTERUSDT",
-   "WLDUSDT",
    "ALGOUSDT",
+   "WLDUSDT",
+   "SKYUSDT",
    "DOTUSDT",
    "ICPUSDT",
-   "ARBUSDT",
    "ONDOUSDT",
    "ETCUSDT",
+   "ARBUSDT",
    "JUPUSDT",
-   "NIGHTUSDT",
-   "POLUSDT",
    "LITUSDT",
+   "POLUSDT",
+   "NIGHTUSDT",
    "RENDERUSDT",
    "币安人生USDT",
-   "INJUSDT",
-   "ATOMUSDT",
-   "NEXOUSDT",
    "STRKUSDT",
+   "ATOMUSDT",
+   "INJUSDT",
+   "NEXOUSDT",
    "CAKEUSDT",
    "ZROUSDT",
-   "FILUSDT",
-   "BTTUSDT",
-   "DASHUSDT",
    "VETUSDT",
+   "DASHUSDT",
+   "BTTUSDT",
+   "FILUSDT",
    "ETHFIUSDT",
    "RAYUSDT",
    "STXUSDT",
    "PYTHUSDT",
-   "APTUSDT",
    "AEROUSDT",
+   "APTUSDT",
    "TRUMPUSDT",
    "SUNUSDT",
    "TIAUSDT",
    "MONUSDT",
-   "FRAXUSDT",
-   "CRVUSDT",
-   "VIRTUALUSDT",
-   "SEIUSDT",
    "XTZUSDT",
+   "FRAXUSDT",
+   "VIRTUALUSDT",
+   "CRVUSDT",
+   "SEIUSDT",
    "SENTUSDT",
    "LUNCUSDT",
    "BEAMUSDT",
    "PENGUUSDT",
    "FETUSDT",
-   "LDOUSDT",
    "KITEUSDT",
-   "GNOUSDT",
    "WLFIUSDT",
-   "BONKUSDT",
+   "GNOUSDT",
+   "LDOUSDT",
    "KAIAUSDT",
+   "BONKUSDT",
    "NVDABUSDT",
    "PENDLEUSDT",
-   "FFUSDT",
    "GRTUSDT",
    "CFXUSDT",
+   "FFUSDT",
    "RUNEUSDT",
    "OPUSDT",
    "FLOKIUSDT",
@@ -185,7 +173,8 @@
    "CRCLBUSDT",
    "ENSUSDT",
    "SPCXBUSDT",
-   "IOTAUSDT"
+   "IOTAUSDT",
+   "WIFUSDT"
   ]
  }
 }
