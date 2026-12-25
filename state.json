@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798164000000,
-  "1h": 1798160400000,
+  "15m": 1798167600000,
+  "1h": 1798164000000,
   "4h": 1798142400000,
   "1d": 1798070400000,
   "1w": 1797206400000
@@ -79,13 +79,67 @@
    ]
   },
   "15m|XPLUSDT": {
-   "zone": "0.02584",
+   "zone": "0.02596",
    "kinds": [
-    "APPROACH"
+    "SWEEP"
    ]
   },
   "15m|ASTERUSDT": {
    "zone": "0.3974",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRAMUSDT": {
+   "zone": "0.72",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ETHFIUSDT": {
+   "zone": "0.368",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|AEROUSDT": {
+   "zone": "0.4031",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|MONUSDT": {
+   "zone": "0.008668",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SENTUSDT": {
+   "zone": "0.02792",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PENDLEUSDT": {
+   "zone": "0.917",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRTUSDT": {
+   "zone": "0.01392",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CFXUSDT": {
+   "zone": "0.02917",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|DCRUSDT": {
+   "zone": "7.47",
    "kinds": [
     "APPROACH"
    ]
