@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798236000000,
+  "15m": 1798237800000,
   "1h": 1798232400000,
   "4h": 1798214400000,
   "1d": 1798070400000,
@@ -65,6 +65,24 @@
   },
   "15m|JSTUSDT": {
    "zone": "0.1669",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ATOMUSDT": {
+   "zone": "0.936",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CRCLBUSDT": {
+   "zone": "47.23",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|WIFUSDT": {
+   "zone": "0.1133",
    "kinds": [
     "APPROACH"
    ]
