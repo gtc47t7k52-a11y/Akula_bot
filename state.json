@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798202700000,
+  "15m": 1798205400000,
   "1h": 1798200000000,
   "4h": 1798185600000,
   "1d": 1798070400000,
@@ -52,62 +52,29 @@
   "15m|NIGHTUSDT": {
    "zone": "0.03863",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ZECUSDT": {
-   "zone": "812.3",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ZROUSDT": {
-   "zone": "0.646",
-   "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|RAYUSDT": {
    "zone": "1.3394",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|KITEUSDT": {
-   "zone": "0.0638",
-   "kinds": [
-    "SWEEP",
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|UNIUSDT": {
    "zone": "4.528",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|XRPUSDT": {
-   "zone": "0.8235",
-   "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|AAVEUSDT": {
    "zone": "97.95",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|VETUSDT": {
-   "zone": "0.004626",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|AEROUSDT": {
-   "zone": "0.4145",
-   "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|XTZUSDT": {
@@ -124,6 +91,60 @@
   },
   "1h|XTZUSDT": {
    "zone": "0.1962",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XLMUSDT": {
+   "zone": "0.1168",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRAMUSDT": {
+   "zone": "0.73",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|WLFIUSDT": {
+   "zone": "0.0068",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|PENDLEUSDT": {
+   "zone": "0.961",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|FFUSDT": {
+   "zone": "0.04212",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRTUSDT": {
+   "zone": "0.01392",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CFXUSDT": {
+   "zone": "0.02917",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|DCRUSDT": {
+   "zone": "7.57",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CRCLBUSDT": {
+   "zone": "47.23",
    "kinds": [
     "APPROACH"
    ]
