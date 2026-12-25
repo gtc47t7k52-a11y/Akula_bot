@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798189200000,
-  "1h": 1798185600000,
+  "15m": 1798191900000,
+  "1h": 1798189200000,
   "4h": 1798171200000,
   "1d": 1798070400000,
   "1w": 1797206400000
@@ -49,12 +49,6 @@
     "APPROACH"
    ]
   },
-  "15m|VETUSDT": {
-   "zone": "0.004499",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|HYPEUSDT": {
    "zone": "69.92",
    "kinds": [
@@ -76,11 +70,19 @@
   "15m|FRAXUSDT": {
    "zone": "0.3526",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|SENTUSDT": {
    "zone": "0.02792",
+   "kinds": [
+    "APPROACH",
+    "WAIT"
+   ]
+  },
+  "15m|DCRUSDT": {
+   "zone": "7.57",
    "kinds": [
     "APPROACH"
    ]
