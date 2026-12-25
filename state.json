@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798191900000,
+  "15m": 1798194600000,
   "1h": 1798189200000,
   "4h": 1798171200000,
   "1d": 1798070400000,
@@ -49,12 +49,6 @@
     "APPROACH"
    ]
   },
-  "15m|HYPEUSDT": {
-   "zone": "69.92",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|NIGHTUSDT": {
    "zone": "0.03833",
    "kinds": [
@@ -81,8 +75,14 @@
     "WAIT"
    ]
   },
-  "15m|DCRUSDT": {
-   "zone": "7.57",
+  "15m|NEARUSDT": {
+   "zone": "2.275",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CAKEUSDT": {
+   "zone": "1.507",
    "kinds": [
     "APPROACH"
    ]
