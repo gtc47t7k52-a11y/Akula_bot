@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798272000000,
+  "15m": 1798273800000,
   "1h": 1798268400000,
   "4h": 1798257600000,
   "1d": 1798156800000,
@@ -103,12 +103,6 @@
     "APPROACH"
    ]
   },
-  "15m|CRVUSDT": {
-   "zone": "0.1351",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|IOTAUSDT": {
    "zone": "0.024",
    "kinds": [
@@ -117,6 +111,18 @@
   },
   "1h|CRVUSDT": {
    "zone": "0.1351",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ZECUSDT": {
+   "zone": "787",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ARUSDT": {
+   "zone": "2.006",
    "kinds": [
     "APPROACH"
    ]
