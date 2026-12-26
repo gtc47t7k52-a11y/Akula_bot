@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798292700000,
+  "15m": 1798295400000,
   "1h": 1798290000000,
   "4h": 1798272000000,
   "1d": 1798156800000,
@@ -61,12 +61,6 @@
     "APPROACH"
    ]
   },
-  "15m|ENAUSDT": {
-   "zone": "0.1262",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|ATOMUSDT": {
    "zone": "0.936",
    "kinds": [
@@ -88,7 +82,8 @@
   "15m|JSTUSDT": {
    "zone": "0.16866",
    "kinds": [
-    "ENTRY"
+    "ENTRY",
+    "APPROACH"
    ]
   },
   "1h|JSTUSDT": {
@@ -105,6 +100,12 @@
   },
   "15m|LDOUSDT": {
    "zone": "0.2153",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ENSUSDT": {
+   "zone": "2.88",
    "kinds": [
     "APPROACH"
    ]
