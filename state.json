@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1798269300000,
-  "1h": 1798264800000,
-  "4h": 1798243200000,
+  "15m": 1798272000000,
+  "1h": 1798268400000,
+  "4h": 1798257600000,
   "1d": 1798156800000,
   "1w": 1797206400000
  },
@@ -55,20 +55,8 @@
     "APPROACH"
    ]
   },
-  "15m|ZECUSDT": {
-   "zone": "787",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|PEPEUSDT": {
    "zone": "3.84e-06",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "1h|CAKEUSDT": {
-   "zone": "1.472",
    "kinds": [
     "APPROACH"
    ]
@@ -87,12 +75,6 @@
   },
   "15m|ATOMUSDT": {
    "zone": "0.936",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "1h|BTCUSDT": {
-   "zone": "48201",
    "kinds": [
     "APPROACH"
    ]
@@ -117,6 +99,24 @@
   },
   "1h|RUNEUSDT": {
    "zone": "0.468",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CRVUSDT": {
+   "zone": "0.1351",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|IOTAUSDT": {
+   "zone": "0.024",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|CRVUSDT": {
+   "zone": "0.1351",
    "kinds": [
     "APPROACH"
    ]
