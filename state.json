@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798303500000,
+  "15m": 1798305300000,
   "1h": 1798300800000,
   "4h": 1798286400000,
   "1d": 1798156800000,
@@ -49,22 +49,8 @@
     "APPROACH"
    ]
   },
-  "15m|SUIUSDT": {
-   "zone": "0.5682",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT"
-   ]
-  },
   "15m|ATOMUSDT": {
    "zone": "0.936",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|IOTAUSDT": {
-   "zone": "0.024",
    "kinds": [
     "APPROACH"
    ]
@@ -96,12 +82,6 @@
   },
   "15m|LINKUSDT": {
    "zone": "7.741",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|QNTUSDT": {
-   "zone": "116.23",
    "kinds": [
     "APPROACH"
    ]
