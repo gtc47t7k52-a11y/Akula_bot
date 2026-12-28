@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798430400000,
-  "1h": 1798426800000,
+  "15m": 1798434900000,
+  "1h": 1798430400000,
   "4h": 1798416000000,
   "1d": 1798329600000,
   "1w": 1797811200000
@@ -43,14 +43,6 @@
     "APPROACH"
    ]
   },
-  "1h|XRPUSDT": {
-   "zone": "0.7917",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT"
-   ]
-  },
   "1h|JSTUSDT": {
    "zone": "0.1669",
    "kinds": [
@@ -60,7 +52,8 @@
   "15m|HYPEUSDT": {
    "zone": "68.61",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|UNIUSDT": {
@@ -109,12 +102,6 @@
     "APPROACH"
    ]
   },
-  "1h|RUNEUSDT": {
-   "zone": "0.488",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "1h|BTCUSDT": {
    "zone": "48201",
    "kinds": [
@@ -145,10 +132,40 @@
     "APPROACH"
    ]
   },
-  "1h|ENAUSDT": {
-   "zone": "0.1262",
+  "1h|DOGEUSDT": {
+   "zone": "0.04669",
    "kinds": [
-    "WAIT"
+    "APPROACH"
+   ]
+  },
+  "1h|LINKUSDT": {
+   "zone": "7.479",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|AVAXUSDT": {
+   "zone": "5.54",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|JUPUSDT": {
+   "zone": "0.1867",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|DASHUSDT": {
+   "zone": "28.39",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|FILUSDT": {
+   "zone": "0.4172",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
