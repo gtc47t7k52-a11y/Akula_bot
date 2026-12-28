@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798489800000,
-  "1h": 1798484400000,
+  "15m": 1798492500000,
+  "1h": 1798488000000,
   "4h": 1798473600000,
   "1d": 1798329600000,
   "1w": 1797811200000
@@ -51,7 +51,8 @@
    "kinds": [
     "APPROACH",
     "SWEEP",
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "1h|ETHUSDT": {
@@ -75,16 +76,11 @@
     "APPROACH"
    ]
   },
-  "1h|HBARUSDT": {
-   "zone": "0.04378",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "1h|SUIUSDT": {
    "zone": "0.5445",
    "kinds": [
-    "WAIT"
+    "WAIT",
+    "SWEEP"
    ]
   },
   "1h|RENDERUSDT": {
@@ -102,7 +98,8 @@
   "1h|JASMYUSDT": {
    "zone": "0.00254",
    "kinds": [
-    "WAIT"
+    "WAIT",
+    "SWEEP"
    ]
   },
   "15m|SUNUSDT": {
@@ -116,7 +113,8 @@
    "zone": "7.36",
    "kinds": [
     "APPROACH",
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "1h|ATOMUSDT": {
@@ -133,6 +131,18 @@
   },
   "15m|PREDICTUSDT": {
    "zone": "0.7454",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|SPCXBUSDT": {
+   "zone": "151.31",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|STRKUSDT": {
+   "zone": "0.05217",
    "kinds": [
     "APPROACH"
    ]
