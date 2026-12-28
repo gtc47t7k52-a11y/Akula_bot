@@ -1,10 +1,10 @@
 {
  "last": {
-  "15m": 1798413300000,
-  "1h": 1798408800000,
-  "4h": 1798387200000,
-  "1d": 1798243200000,
-  "1w": 1797206400000
+  "15m": 1798415100000,
+  "1h": 1798412400000,
+  "4h": 1798401600000,
+  "1d": 1798329600000,
+  "1w": 1797811200000
  },
  "sent": {
   "1w|PAXGUSDT": {
@@ -46,41 +46,39 @@
   "1h|XRPUSDT": {
    "zone": "0.7917",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|SPCXBUSDT": {
    "zone": "155.14",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|BNBUSDT": {
    "zone": "464",
    "kinds": [
     "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|LDOUSDT": {
-   "zone": "0.2163",
-   "kinds": [
-    "APPROACH",
-    "SWEEP"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "15m|LTCUSDT": {
    "zone": "41.49",
    "kinds": [
     "APPROACH",
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "15m|STRKUSDT": {
    "zone": "0.05931",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "1h|JSTUSDT": {
@@ -92,11 +90,12 @@
   "15m|BTCUSDT": {
    "zone": "49258.1",
    "kinds": [
-    "WAIT"
+    "WAIT",
+    "ENTRY"
    ]
   },
   "15m|HYPEUSDT": {
-   "zone": "68.54",
+   "zone": "68.61",
    "kinds": [
     "APPROACH"
    ]
@@ -121,7 +120,7 @@
    ]
   },
   "15m|ETHUSDT": {
-   "zone": "1552.07",
+   "zone": "1566.92",
    "kinds": [
     "APPROACH"
    ]
@@ -141,19 +140,51 @@
   "15m|AAVEUSDT": {
    "zone": "93.65",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "ENTRY"
    ]
   },
   "15m|MONUSDT": {
    "zone": "0.008756",
    "kinds": [
-    "SWEEP"
+    "SWEEP",
+    "ENTRY"
    ]
   },
   "15m|ARUSDT": {
    "zone": "2.057",
    "kinds": [
     "WAIT"
+   ]
+  },
+  "15m|SHIBUSDT": {
+   "zone": "3.13e-06",
+   "kinds": [
+    "ENTRY"
+   ]
+  },
+  "15m|NEXOUSDT": {
+   "zone": "0.509",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|ADAUSDT": {
+   "zone": "0.1218",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|TRUMPUSDT": {
+   "zone": "0.744",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "4h|PEPEUSDT": {
+   "zone": "3.71e-06",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
