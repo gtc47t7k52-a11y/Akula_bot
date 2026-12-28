@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1798438500000,
-  "1h": 1798434000000,
-  "4h": 1798416000000,
+  "15m": 1798443900000,
+  "1h": 1798441200000,
+  "4h": 1798430400000,
   "1d": 1798329600000,
   "1w": 1797811200000
  },
@@ -37,37 +37,18 @@
     "WAIT"
    ]
   },
-  "1h|TRXUSDT": {
-   "zone": "0.2856",
+  "1h|JSTUSDT": {
+   "zone": "0.1669",
    "kinds": [
     "APPROACH",
     "SWEEP"
    ]
   },
-  "1h|JSTUSDT": {
-   "zone": "0.1669",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|HYPEUSDT": {
-   "zone": "68.61",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|UNIUSDT": {
-   "zone": "4.468",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
   "1h|ADAUSDT": {
    "zone": "0.1218",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "4h|PEPEUSDT": {
@@ -80,67 +61,150 @@
   "1h|SHIBUSDT": {
    "zone": "3.07e-06",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|SEIUSDT": {
    "zone": "0.02905",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|BTCUSDT": {
    "zone": "48201",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|ETCUSDT": {
    "zone": "4.7",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|TAOUSDT": {
    "zone": "177.1",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|CAKEUSDT": {
    "zone": "1.49",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "15m|SUNUSDT": {
    "zone": "0.01304",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|LINKUSDT": {
    "zone": "7.479",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|AVAXUSDT": {
    "zone": "5.54",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|JUPUSDT": {
    "zone": "0.1867",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|DASHUSDT": {
    "zone": "28.39",
    "kinds": [
+    "APPROACH",
+    "SWEEP"
+   ]
+  },
+  "1h|ETHUSDT": {
+   "zone": "1526.4",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "1h|BNBUSDT": {
+   "zone": "445",
+   "kinds": [
     "APPROACH"
+   ]
+  },
+  "1h|SOLUSDT": {
+   "zone": "57.95",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|DOGEUSDT": {
+   "zone": "0.04669",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "1h|BCHUSDT": {
+   "zone": "178.8",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PUMPUSDT": {
+   "zone": "0.003018",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "1h|ATOMUSDT": {
+   "zone": "0.885",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|FILUSDT": {
+   "zone": "0.4172",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "1h|KITEUSDT": {
+   "zone": "0.0625",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PENDLEUSDT": {
+   "zone": "0.902",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|CRCLBUSDT": {
+   "zone": "44.73",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "4h|PUMPUSDT": {
+   "zone": "0.003018",
+   "kinds": [
+    "SWEEP"
    ]
   }
  },
