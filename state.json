@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798488000000,
+  "15m": 1798489800000,
   "1h": 1798484400000,
   "4h": 1798473600000,
   "1d": 1798329600000,
@@ -108,17 +108,31 @@
   "15m|SUNUSDT": {
    "zone": "0.01299",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|DCRUSDT": {
    "zone": "7.36",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|ATOMUSDT": {
    "zone": "0.885",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|JSTUSDT": {
+   "zone": "0.16878",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PREDICTUSDT": {
+   "zone": "0.7454",
    "kinds": [
     "APPROACH"
    ]
