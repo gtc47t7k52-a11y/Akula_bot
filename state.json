@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798503300000,
-  "1h": 1798498800000,
+  "15m": 1798511400000,
+  "1h": 1798506000000,
   "4h": 1798488000000,
   "1d": 1798416000000,
   "1w": 1797811200000
@@ -69,27 +69,27 @@
     "WAIT"
    ]
   },
-  "15m|PREDICTUSDT": {
-   "zone": "0.7454",
+  "15m|AAVEUSDT": {
+   "zone": "95.74",
    "kinds": [
     "APPROACH"
    ]
   },
-  "15m|JSTUSDT": {
-   "zone": "0.17094",
-   "kinds": [
-    "ENTRY"
-   ]
-  },
-  "15m|PUMPUSDT": {
-   "zone": "0.00338",
+  "15m|TRUMPUSDT": {
+   "zone": "0.756",
    "kinds": [
     "APPROACH"
+   ]
+  },
+  "1h|DCRUSDT": {
+   "zone": "7.4",
+   "kinds": [
+    "WAIT"
    ]
   }
  },
  "universe": {
-  "ts": 1798465444.6932995,
+  "ts": 1798513136.6474838,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -107,8 +107,8 @@
    "XLMUSDT",
    "BCHUSDT",
    "LTCUSDT",
-   "XAUTUSDT",
    "NEARUSDT",
+   "XAUTUSDT",
    "UNIUSDT",
    "AVAXUSDT",
    "SUIUSDT",
@@ -116,38 +116,38 @@
    "TAOUSDT",
    "HBARUSDT",
    "SHIBUSDT",
-   "ENAUSDT",
    "QNTUSDT",
+   "ENAUSDT",
    "PEPEUSDT",
    "PAXGUSDT",
    "AAVEUSDT",
-   "JSTUSDT",
    "PUMPUSDT",
+   "JSTUSDT",
    "MORPHOUSDT",
    "SKYUSDT",
-   "ASTERUSDT",
    "ALGOUSDT",
+   "ASTERUSDT",
    "WLDUSDT",
    "DOTUSDT",
    "ICPUSDT",
    "ETCUSDT",
    "ONDOUSDT",
    "ARBUSDT",
+   "NIGHTUSDT",
    "JUPUSDT",
    "LITUSDT",
-   "NIGHTUSDT",
    "POLUSDT",
-   "币安人生USDT",
    "RENDERUSDT",
+   "币安人生USDT",
    "NEXOUSDT",
-   "ATOMUSDT",
    "INJUSDT",
+   "ATOMUSDT",
    "CAKEUSDT",
    "STRKUSDT",
    "BTTUSDT",
-   "ZROUSDT",
    "DASHUSDT",
    "FILUSDT",
+   "ZROUSDT",
    "VETUSDT",
    "RAYUSDT",
    "ETHFIUSDT",
@@ -162,20 +162,20 @@
    "FRAXUSDT",
    "CRVUSDT",
    "VIRTUALUSDT",
-   "SENTUSDT",
    "XTZUSDT",
    "SEIUSDT",
    "KITEUSDT",
    "BEAMUSDT",
+   "SENTUSDT",
    "LUNCUSDT",
    "PENGUUSDT",
    "LDOUSDT",
+   "PENDLEUSDT",
    "GNOUSDT",
    "FETUSDT",
    "WLFIUSDT",
    "BONKUSDT",
    "NVDABUSDT",
-   "PENDLEUSDT",
    "KAIAUSDT",
    "RUNEUSDT",
    "CFXUSDT",
@@ -185,11 +185,11 @@
    "DCRUSDT",
    "ARUSDT",
    "JASMYUSDT",
-   "SPCXBUSDT",
-   "CRCLBUSDT",
-   "FFUSDT",
    "XPLUSDT",
-   "PREDICTUSDT"
+   "CRCLBUSDT",
+   "SPCXBUSDT",
+   "KMNOUSDT",
+   "ENSUSDT"
   ]
  }
 }
