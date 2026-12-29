@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798518600000,
-  "1h": 1798513200000,
+  "15m": 1798524000000,
+  "1h": 1798520400000,
   "4h": 1798502400000,
   "1d": 1798416000000,
   "1w": 1797811200000
@@ -63,16 +63,28 @@
     "ENTRY"
    ]
   },
-  "15m|NIGHTUSDT": {
-   "zone": "0.0407",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "4h|PEPEUSDT": {
    "zone": "3.71e-06",
    "kinds": [
     "WAIT"
+   ]
+  },
+  "15m|PUMPUSDT": {
+   "zone": "0.003433",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|DOGEUSDT": {
+   "zone": "0.04669",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|AVAXUSDT": {
+   "zone": "5.54",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
