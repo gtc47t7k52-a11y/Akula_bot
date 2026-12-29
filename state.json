@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1798570800000,
-  "1h": 1798567200000,
-  "4h": 1798545600000,
+  "15m": 1798573500000,
+  "1h": 1798570800000,
+  "4h": 1798560000000,
   "1d": 1798416000000,
   "1w": 1797811200000
  },
@@ -44,12 +44,6 @@
     "WAIT"
    ]
   },
-  "4h|PEPEUSDT": {
-   "zone": "3.71e-06",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "1h|AVAXUSDT": {
    "zone": "5.54",
    "kinds": [
@@ -67,7 +61,8 @@
   "1h|ETHUSDT": {
    "zone": "1526.4",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|BCHUSDT": {
@@ -83,12 +78,6 @@
     "APPROACH"
    ]
   },
-  "15m|JASMYUSDT": {
-   "zone": "0.00253",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "1h|HBARUSDT": {
    "zone": "0.04423",
    "kinds": [
@@ -98,7 +87,8 @@
   "1h|CRCLBUSDT": {
    "zone": "44.73",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|JSTUSDT": {
@@ -121,6 +111,30 @@
   },
   "15m|TRXUSDT": {
    "zone": "0.2825",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|WLFIUSDT": {
+   "zone": "0.0061",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "1h|SOLUSDT": {
+   "zone": "57.95",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|ATOMUSDT": {
+   "zone": "0.885",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|DCRUSDT": {
+   "zone": "7.4",
    "kinds": [
     "APPROACH"
    ]
