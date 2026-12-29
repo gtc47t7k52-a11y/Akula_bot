@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798555500000,
+  "15m": 1798558200000,
   "1h": 1798552800000,
   "4h": 1798531200000,
   "1d": 1798416000000,
@@ -97,17 +97,12 @@
   "15m|UNIUSDT": {
    "zone": "4.603",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
-  "15m|NEXOUSDT": {
-   "zone": "0.501",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|SPCXBUSDT": {
-   "zone": "151.31",
+  "15m|JSTUSDT": {
+   "zone": "0.17693",
    "kinds": [
     "APPROACH"
    ]
