@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798695900000,
-  "1h": 1798693200000,
+  "15m": 1798701300000,
+  "1h": 1798696800000,
   "4h": 1798675200000,
   "1d": 1798588800000,
   "1w": 1797811200000
@@ -72,17 +72,18 @@
   "15m|PUMPUSDT": {
    "zone": "0.00361",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ASTERUSDT": {
-   "zone": "0.3971",
+   "zone": "0.3995",
    "kinds": [
     "APPROACH"
    ]
   },
   "15m|ATOMUSDT": {
-   "zone": "0.949",
+   "zone": "0.953",
    "kinds": [
     "APPROACH"
    ]
@@ -103,6 +104,72 @@
    "zone": "0.0027",
    "kinds": [
     "APPROACH"
+   ]
+  },
+  "15m|HYPEUSDT": {
+   "zone": "69.76",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|UNIUSDT": {
+   "zone": "4.87",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ENAUSDT": {
+   "zone": "0.1257",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|STRKUSDT": {
+   "zone": "0.08062",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|INJUSDT": {
+   "zone": "5.203",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|LDOUSDT": {
+   "zone": "0.2258",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GNOUSDT": {
+   "zone": "68.98",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|RUNEUSDT": {
+   "zone": "0.482",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|CFXUSDT": {
+   "zone": "0.02936",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|币安人生USDT": {
+   "zone": "0.573",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|RUNEUSDT": {
+   "zone": "0.482",
+   "kinds": [
+    "SWEEP"
    ]
   }
  },
