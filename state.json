@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798704900000,
-  "1h": 1798700400000,
+  "15m": 1798707600000,
+  "1h": 1798704000000,
   "4h": 1798689600000,
   "1d": 1798588800000,
   "1w": 1797811200000
@@ -79,7 +79,8 @@
   "15m|SENTUSDT": {
    "zone": "0.02779",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|JASMYUSDT": {
@@ -113,12 +114,6 @@
     "WAIT"
    ]
   },
-  "15m|INJUSDT": {
-   "zone": "5.203",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|LDOUSDT": {
    "zone": "0.2258",
    "kinds": [
@@ -139,20 +134,45 @@
     "WAIT"
    ]
   },
-  "15m|RAYUSDT": {
-   "zone": "1.3163",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|AEROUSDT": {
    "zone": "0.4312",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|WLFIUSDT": {
    "zone": "0.0064",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRAMUSDT": {
+   "zone": "0.693",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ICPUSDT": {
+   "zone": "1.449",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|KAIAUSDT": {
+   "zone": "0.02472",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|CFXUSDT": {
+   "zone": "0.02936",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "1h|币安人生USDT": {
+   "zone": "0.573",
    "kinds": [
     "APPROACH"
    ]
