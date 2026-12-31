@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1798729200000,
-  "1h": 1798725600000,
-  "4h": 1798704000000,
+  "15m": 1798732800000,
+  "1h": 1798729200000,
+  "4h": 1798718400000,
   "1d": 1798588800000,
   "1w": 1797811200000
  },
@@ -56,7 +56,8 @@
    "zone": "469.1",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|ASTERUSDT": {
@@ -74,21 +75,6 @@
     "ENTRY"
    ]
   },
-  "15m|GRAMUSDT": {
-   "zone": "0.693",
-   "kinds": [
-    "APPROACH",
-    "SWEEP",
-    "WAIT"
-   ]
-  },
-  "15m|ICPUSDT": {
-   "zone": "1.453",
-   "kinds": [
-    "SWEEP",
-    "WAIT"
-   ]
-  },
   "15m|KAIAUSDT": {
    "zone": "0.02472",
    "kinds": [
@@ -99,28 +85,8 @@
   "1h|币安人生USDT": {
    "zone": "0.573",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|STXUSDT": {
-   "zone": "0.1833",
-   "kinds": [
     "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|ALGOUSDT": {
-   "zone": "0.1142",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|GNOUSDT": {
-   "zone": "68.66",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
+    "SWEEP"
    ]
   },
   "1h|LDOUSDT": {
@@ -145,7 +111,8 @@
   "15m|SHIBUSDT": {
    "zone": "2.97e-06",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ONDOUSDT": {
@@ -159,7 +126,8 @@
    "zone": "1.01",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|ATOMUSDT": {
@@ -190,35 +158,17 @@
     "WAIT"
    ]
   },
-  "1h|ALGOUSDT": {
-   "zone": "0.1142",
-   "kinds": [
-    "APPROACH",
-    "SWEEP"
-   ]
-  },
   "15m|XRPUSDT": {
    "zone": "0.7396",
    "kinds": [
     "APPROACH"
    ]
   },
-  "15m|ZECUSDT": {
-   "zone": "1035.4",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "15m|UNIUSDT": {
    "zone": "4.87",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|XAUTUSDT": {
-   "zone": "3541.35",
-   "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|AVAXUSDT": {
@@ -230,43 +180,29 @@
   "15m|HBARUSDT": {
    "zone": "0.04391",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|PAXGUSDT": {
-   "zone": "3532.82",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ETCUSDT": {
-   "zone": "4.79",
-   "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "15m|ZROUSDT": {
    "zone": "0.599",
    "kinds": [
-    "SWEEP"
-   ]
-  },
-  "15m|AEROUSDT": {
-   "zone": "0.4277",
-   "kinds": [
-    "APPROACH"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "15m|VIRTUALUSDT": {
    "zone": "0.2944",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|AEROUSDT": {
    "zone": "0.4277",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "SWEEP"
    ]
   },
   "1h|DCRUSDT": {
@@ -274,10 +210,136 @@
    "kinds": [
     "WAIT"
    ]
+  },
+  "15m|SOLUSDT": {
+   "zone": "60.33",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|LINKUSDT": {
+   "zone": "7.3",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|XLMUSDT": {
+   "zone": "0.106",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|BCHUSDT": {
+   "zone": "179.6",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|LTCUSDT": {
+   "zone": "41.12",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|PUMPUSDT": {
+   "zone": "0.003557",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|DOTUSDT": {
+   "zone": "0.516",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ARBUSDT": {
+   "zone": "0.0933",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|JUPUSDT": {
+   "zone": "0.188",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|CAKEUSDT": {
+   "zone": "1.466",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|ETHFIUSDT": {
+   "zone": "0.3207",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|PYTHUSDT": {
+   "zone": "0.03948",
+   "kinds": [
+    "SWEEP"
+   ]
+  },
+  "15m|APTUSDT": {
+   "zone": "0.316",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|TRUMPUSDT": {
+   "zone": "0.746",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|PENDLEUSDT": {
+   "zone": "0.962",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|GRTUSDT": {
+   "zone": "0.01295",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|OPUSDT": {
+   "zone": "0.0627",
+   "kinds": [
+    "WAIT"
+   ]
+  },
+  "15m|XPLUSDT": {
+   "zone": "0.02397",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PUMPUSDT": {
+   "zone": "0.003557",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|CAKEUSDT": {
+   "zone": "1.466",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "4h|SPCXBUSDT": {
+   "zone": "147.17",
+   "kinds": [
+    "APPROACH"
+   ]
   }
  },
  "universe": {
-  "ts": 1798690729.9182456,
+  "ts": 1798734122.8894305,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -288,8 +350,8 @@
    "TRXUSDT",
    "ZECUSDT",
    "HYPEUSDT",
-   "DOGEUSDT",
    "XMRUSDT",
+   "DOGEUSDT",
    "LINKUSDT",
    "ADAUSDT",
    "XLMUSDT",
@@ -302,8 +364,8 @@
    "SUIUSDT",
    "GRAMUSDT",
    "HBARUSDT",
-   "SHIBUSDT",
    "TAOUSDT",
+   "SHIBUSDT",
    "ENAUSDT",
    "QNTUSDT",
    "PEPEUSDT",
@@ -313,72 +375,71 @@
    "JSTUSDT",
    "MORPHOUSDT",
    "ALGOUSDT",
-   "SKYUSDT",
-   "WLDUSDT",
    "ASTERUSDT",
+   "SKYUSDT",
    "DOTUSDT",
+   "WLDUSDT",
    "ICPUSDT",
    "ETCUSDT",
    "ARBUSDT",
-   "ONDOUSDT",
    "NIGHTUSDT",
+   "ONDOUSDT",
    "JUPUSDT",
    "STRKUSDT",
    "LITUSDT",
    "POLUSDT",
    "币安人生USDT",
    "RENDERUSDT",
-   "INJUSDT",
    "ATOMUSDT",
+   "INJUSDT",
    "NEXOUSDT",
    "CAKEUSDT",
    "DASHUSDT",
    "FILUSDT",
-   "ZROUSDT",
    "BTTUSDT",
+   "ZROUSDT",
    "RAYUSDT",
    "STXUSDT",
    "VETUSDT",
-   "ETHFIUSDT",
    "AEROUSDT",
+   "ETHFIUSDT",
    "PYTHUSDT",
    "APTUSDT",
    "TRUMPUSDT",
-   "MONUSDT",
-   "TIAUSDT",
    "SUNUSDT",
-   "PENGUUSDT",
-   "CRVUSDT",
+   "TIAUSDT",
+   "MONUSDT",
    "FRAXUSDT",
    "XTZUSDT",
-   "VIRTUALUSDT",
+   "PENGUUSDT",
+   "CRVUSDT",
    "SEIUSDT",
-   "SENTUSDT",
    "KITEUSDT",
+   "SENTUSDT",
+   "VIRTUALUSDT",
    "LUNCUSDT",
    "BEAMUSDT",
    "LDOUSDT",
    "GNOUSDT",
-   "WLFIUSDT",
    "PENDLEUSDT",
+   "WLFIUSDT",
    "BONKUSDT",
    "FETUSDT",
-   "RUNEUSDT",
-   "KAIAUSDT",
    "NVDABUSDT",
+   "KAIAUSDT",
+   "RUNEUSDT",
    "CFXUSDT",
-   "OPUSDT",
    "GRTUSDT",
+   "OPUSDT",
    "FLOKIUSDT",
    "ARUSDT",
    "DCRUSDT",
-   "XPLUSDT",
    "JASMYUSDT",
+   "KMNOUSDT",
+   "XPLUSDT",
    "ENSUSDT",
    "CRCLBUSDT",
-   "KMNOUSDT",
-   "SPCXBUSDT",
-   "WIFUSDT"
+   "SPCXBUSDT"
   ]
  }
 }
