@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798707600000,
-  "1h": 1798704000000,
+  "15m": 1798711200000,
+  "1h": 1798707600000,
   "4h": 1798689600000,
   "1d": 1798588800000,
   "1w": 1797811200000
@@ -54,12 +54,6 @@
   "15m|SUIUSDT": {
    "zone": "0.5646",
    "kinds": [
-    "APPROACH"
-   ]
-  },
-  "1h|JSTUSDT": {
-   "zone": "0.18113",
-   "kinds": [
     "APPROACH",
     "WAIT"
    ]
@@ -76,55 +70,23 @@
     "APPROACH"
    ]
   },
-  "15m|SENTUSDT": {
-   "zone": "0.02779",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
   "15m|JASMYUSDT": {
    "zone": "0.0027",
    "kinds": [
     "APPROACH"
    ]
   },
-  "15m|HYPEUSDT": {
-   "zone": "69.76",
+  "15m|LDOUSDT": {
+   "zone": "0.2258",
    "kinds": [
     "APPROACH",
     "WAIT"
    ]
   },
-  "15m|UNIUSDT": {
-   "zone": "4.87",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ENAUSDT": {
-   "zone": "0.1257",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|STRKUSDT": {
-   "zone": "0.08062",
-   "kinds": [
-    "WAIT"
-   ]
-  },
-  "15m|LDOUSDT": {
-   "zone": "0.2258",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|GNOUSDT": {
-   "zone": "68.98",
+   "zone": "68.66",
    "kinds": [
-    "WAIT",
-    "SWEEP"
+    "ENTRY"
    ]
   },
   "1h|RUNEUSDT": {
@@ -132,19 +94,6 @@
    "kinds": [
     "SWEEP",
     "WAIT"
-   ]
-  },
-  "15m|AEROUSDT": {
-   "zone": "0.4312",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|WLFIUSDT": {
-   "zone": "0.0064",
-   "kinds": [
-    "APPROACH"
    ]
   },
   "15m|GRAMUSDT": {
@@ -165,16 +114,34 @@
     "APPROACH"
    ]
   },
-  "15m|CFXUSDT": {
-   "zone": "0.02936",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "1h|币安人生USDT": {
    "zone": "0.573",
    "kinds": [
     "APPROACH"
+   ]
+  },
+  "15m|LTCUSDT": {
+   "zone": "40.6",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|RAYUSDT": {
+   "zone": "1.3163",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "15m|STXUSDT": {
+   "zone": "0.1833",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|LDOUSDT": {
+   "zone": "0.2258",
+   "kinds": [
+    "SWEEP"
    ]
   }
  },
