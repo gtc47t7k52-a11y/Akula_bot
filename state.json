@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798753500000,
+  "15m": 1798756200000,
   "1h": 1798750800000,
   "4h": 1798732800000,
   "1d": 1798588800000,
@@ -51,20 +51,8 @@
     "APPROACH"
    ]
   },
-  "15m|CAKEUSDT": {
-   "zone": "1.466",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "1h|CAKEUSDT": {
    "zone": "1.466",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|DOGEUSDT": {
-   "zone": "0.04538",
    "kinds": [
     "APPROACH"
    ]
@@ -91,14 +79,8 @@
     "ENTRY"
    ]
   },
-  "15m|LINKUSDT": {
-   "zone": "7.3",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
-  "15m|ADAUSDT": {
-   "zone": "0.1216",
+  "15m|SUNUSDT": {
+   "zone": "0.01309",
    "kinds": [
     "APPROACH"
    ]
