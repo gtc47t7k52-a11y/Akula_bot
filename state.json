@@ -1,8 +1,8 @@
 {
  "last": {
-  "15m": 1798774200000,
-  "1h": 1798768800000,
-  "4h": 1798747200000,
+  "15m": 1798777800000,
+  "1h": 1798772400000,
+  "4h": 1798761600000,
   "1d": 1798675200000,
   "1w": 1797811200000
  },
@@ -90,10 +90,28 @@
    "kinds": [
     "APPROACH"
    ]
+  },
+  "15m|BCHUSDT": {
+   "zone": "179.6",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PEPEUSDT": {
+   "zone": "3.67e-06",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PUMPUSDT": {
+   "zone": "0.003557",
+   "kinds": [
+    "APPROACH"
+   ]
   }
  },
  "universe": {
-  "ts": 1798734122.8894305,
+  "ts": 1798779068.5078585,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -116,12 +134,12 @@
    "XAUTUSDT",
    "AVAXUSDT",
    "SUIUSDT",
-   "GRAMUSDT",
    "HBARUSDT",
+   "GRAMUSDT",
    "TAOUSDT",
    "SHIBUSDT",
-   "ENAUSDT",
    "QNTUSDT",
+   "ENAUSDT",
    "PEPEUSDT",
    "PAXGUSDT",
    "AAVEUSDT",
@@ -129,24 +147,24 @@
    "JSTUSDT",
    "MORPHOUSDT",
    "ALGOUSDT",
-   "ASTERUSDT",
    "SKYUSDT",
-   "DOTUSDT",
+   "ASTERUSDT",
    "WLDUSDT",
+   "DOTUSDT",
    "ICPUSDT",
    "ETCUSDT",
    "ARBUSDT",
    "NIGHTUSDT",
    "ONDOUSDT",
-   "JUPUSDT",
    "STRKUSDT",
+   "JUPUSDT",
    "LITUSDT",
-   "POLUSDT",
    "币安人生USDT",
+   "POLUSDT",
    "RENDERUSDT",
    "ATOMUSDT",
-   "INJUSDT",
    "NEXOUSDT",
+   "INJUSDT",
    "CAKEUSDT",
    "DASHUSDT",
    "FILUSDT",
@@ -155,8 +173,8 @@
    "RAYUSDT",
    "STXUSDT",
    "VETUSDT",
-   "AEROUSDT",
    "ETHFIUSDT",
+   "AEROUSDT",
    "PYTHUSDT",
    "APTUSDT",
    "TRUMPUSDT",
@@ -166,34 +184,34 @@
    "FRAXUSDT",
    "XTZUSDT",
    "PENGUUSDT",
+   "KITEUSDT",
    "CRVUSDT",
    "SEIUSDT",
-   "KITEUSDT",
-   "SENTUSDT",
-   "VIRTUALUSDT",
-   "LUNCUSDT",
-   "BEAMUSDT",
    "LDOUSDT",
+   "VIRTUALUSDT",
+   "BEAMUSDT",
+   "LUNCUSDT",
+   "SENTUSDT",
    "GNOUSDT",
-   "PENDLEUSDT",
    "WLFIUSDT",
+   "PENDLEUSDT",
    "BONKUSDT",
    "FETUSDT",
-   "NVDABUSDT",
    "KAIAUSDT",
+   "NVDABUSDT",
    "RUNEUSDT",
    "CFXUSDT",
    "GRTUSDT",
    "OPUSDT",
    "FLOKIUSDT",
-   "ARUSDT",
    "DCRUSDT",
-   "JASMYUSDT",
-   "KMNOUSDT",
+   "ARUSDT",
    "XPLUSDT",
+   "KMNOUSDT",
+   "JASMYUSDT",
+   "SPCXBUSDT",
    "ENSUSDT",
-   "CRCLBUSDT",
-   "SPCXBUSDT"
+   "CRCLBUSDT"
   ]
  }
 }
