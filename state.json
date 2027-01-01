@@ -1,6 +1,6 @@
 {
  "last": {
-  "15m": 1798837200000,
+  "15m": 1798839000000,
   "1h": 1798833600000,
   "4h": 1798819200000,
   "1d": 1798675200000,
@@ -50,16 +50,11 @@
     "WAIT"
    ]
   },
-  "15m|ETHUSDT": {
-   "zone": "1579.32",
-   "kinds": [
-    "APPROACH"
-   ]
-  },
   "15m|SPCXBUSDT": {
    "zone": "153.22",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|NEARUSDT": {
@@ -84,6 +79,12 @@
    "zone": "0.01309",
    "kinds": [
     "WAIT"
+   ]
+  },
+  "15m|WIFUSDT": {
+   "zone": "0.114",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
