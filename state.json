@@ -1,9 +1,9 @@
 {
  "last": {
-  "15m": 1798845300000,
-  "1h": 1798840800000,
-  "4h": 1798819200000,
-  "1d": 1798675200000,
+  "15m": 1798848000000,
+  "1h": 1798844400000,
+  "4h": 1798833600000,
+  "1d": 1798761600000,
   "1w": 1797811200000
  },
  "sent": {
@@ -51,20 +51,6 @@
     "WAIT"
    ]
   },
-  "15m|WIFUSDT": {
-   "zone": "0.114",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
-  "15m|QNTUSDT": {
-   "zone": "119.67",
-   "kinds": [
-    "APPROACH",
-    "WAIT"
-   ]
-  },
   "1h|BTCUSDT": {
    "zone": "47676.3",
    "kinds": [
@@ -83,25 +69,29 @@
    "zone": "0.05338",
    "kinds": [
     "APPROACH",
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "1h|INJUSDT": {
    "zone": "4.851",
    "kinds": [
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "1h|KITEUSDT": {
    "zone": "0.0622",
    "kinds": [
-    "APPROACH"
+    "APPROACH",
+    "WAIT"
    ]
   },
   "1h|ARUSDT": {
    "zone": "1.964",
    "kinds": [
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "1h|SOLUSDT": {
@@ -131,7 +121,8 @@
   "1h|DASHUSDT": {
    "zone": "32.44",
    "kinds": [
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
    ]
   },
   "1h|TIAUSDT": {
@@ -143,7 +134,26 @@
   "1h|PENGUUSDT": {
    "zone": "0.003407",
    "kinds": [
-    "SWEEP"
+    "SWEEP",
+    "WAIT"
+   ]
+  },
+  "1h|ETHUSDT": {
+   "zone": "1521.8",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "4h|SENTUSDT": {
+   "zone": "0.02387",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1d|SENTUSDT": {
+   "zone": "0.02387",
+   "kinds": [
+    "APPROACH"
    ]
   }
  },
