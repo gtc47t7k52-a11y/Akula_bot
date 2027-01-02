@@ -1,7 +1,7 @@
 {
  "last": {
-  "15m": 1798863300000,
-  "1h": 1798858800000,
+  "15m": 1798866000000,
+  "1h": 1798862400000,
   "4h": 1798848000000,
   "1d": 1798761600000,
   "1w": 1797811200000
@@ -34,20 +34,6 @@
   "1w|CRVUSDT": {
    "zone": "0.1801",
    "kinds": [
-    "WAIT"
-   ]
-  },
-  "1h|BTCUSDT": {
-   "zone": "47676.3",
-   "kinds": [
-    "SWEEP",
-    "WAIT"
-   ]
-  },
-  "1h|BNBUSDT": {
-   "zone": "451.6",
-   "kinds": [
-    "SWEEP",
     "WAIT"
    ]
   },
@@ -99,18 +85,6 @@
     "APPROACH"
    ]
   },
-  "1h|NEARUSDT": {
-   "zone": "2.646",
-   "kinds": [
-    "WAIT"
-   ]
-  },
-  "1h|CAKEUSDT": {
-   "zone": "1.466",
-   "kinds": [
-    "WAIT"
-   ]
-  },
   "1h|ATOMUSDT": {
    "zone": "0.893",
    "kinds": [
@@ -140,10 +114,34 @@
    "kinds": [
     "APPROACH"
    ]
+  },
+  "1h|AAVEUSDT": {
+   "zone": "89.39",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|NIGHTUSDT": {
+   "zone": "0.03958",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|PYTHUSDT": {
+   "zone": "0.03614",
+   "kinds": [
+    "APPROACH"
+   ]
+  },
+  "1h|OPUSDT": {
+   "zone": "0.0588",
+   "kinds": [
+    "APPROACH"
+   ]
   }
  },
  "universe": {
-  "ts": 1798823518.1660612,
+  "ts": 1798867465.3069174,
   "ex": "Binance",
   "syms": [
    "BTCUSDT",
@@ -152,8 +150,8 @@
    "XRPUSDT",
    "SOLUSDT",
    "TRXUSDT",
-   "ZECUSDT",
    "HYPEUSDT",
+   "ZECUSDT",
    "XMRUSDT",
    "DOGEUSDT",
    "LINKUSDT",
@@ -162,88 +160,85 @@
    "BCHUSDT",
    "NEARUSDT",
    "LTCUSDT",
-   "UNIUSDT",
    "XAUTUSDT",
+   "UNIUSDT",
    "AVAXUSDT",
    "SUIUSDT",
    "HBARUSDT",
    "GRAMUSDT",
    "TAOUSDT",
    "SHIBUSDT",
-   "ENAUSDT",
    "QNTUSDT",
-   "PEPEUSDT",
+   "ENAUSDT",
    "PAXGUSDT",
+   "PEPEUSDT",
    "AAVEUSDT",
    "PUMPUSDT",
    "JSTUSDT",
-   "MORPHOUSDT",
-   "ALGOUSDT",
    "SKYUSDT",
+   "MORPHOUSDT",
    "ASTERUSDT",
+   "ALGOUSDT",
    "DOTUSDT",
    "WLDUSDT",
    "ICPUSDT",
    "ETCUSDT",
    "NIGHTUSDT",
-   "ARBUSDT",
    "ONDOUSDT",
+   "ARBUSDT",
    "JUPUSDT",
    "STRKUSDT",
    "LITUSDT",
-   "POLUSDT",
    "币安人生USDT",
+   "POLUSDT",
    "RENDERUSDT",
-   "ATOMUSDT",
    "CAKEUSDT",
-   "INJUSDT",
    "NEXOUSDT",
+   "ATOMUSDT",
+   "INJUSDT",
    "DASHUSDT",
-   "ZROUSDT",
-   "FILUSDT",
    "BTTUSDT",
+   "FILUSDT",
+   "ZROUSDT",
+   "VETUSDT",
    "RAYUSDT",
    "STXUSDT",
-   "VETUSDT",
-   "ETHFIUSDT",
    "AEROUSDT",
+   "ETHFIUSDT",
    "PYTHUSDT",
    "APTUSDT",
    "TRUMPUSDT",
-   "TIAUSDT",
    "SUNUSDT",
    "MONUSDT",
-   "PENGUUSDT",
-   "XTZUSDT",
+   "TIAUSDT",
    "FRAXUSDT",
+   "XTZUSDT",
+   "PENGUUSDT",
    "CRVUSDT",
    "SEIUSDT",
+   "BEAMUSDT",
    "KITEUSDT",
    "LDOUSDT",
-   "VIRTUALUSDT",
-   "BEAMUSDT",
    "LUNCUSDT",
-   "SENTUSDT",
+   "VIRTUALUSDT",
    "GNOUSDT",
+   "SENTUSDT",
    "WLFIUSDT",
    "PENDLEUSDT",
-   "BONKUSDT",
    "FETUSDT",
-   "KAIAUSDT",
+   "BONKUSDT",
    "NVDABUSDT",
+   "KAIAUSDT",
    "RUNEUSDT",
    "CFXUSDT",
-   "OPUSDT",
    "GRTUSDT",
+   "OPUSDT",
    "FLOKIUSDT",
-   "ARUSDT",
    "DCRUSDT",
-   "XPLUSDT",
+   "ARUSDT",
    "JASMYUSDT",
-   "KMNOUSDT",
-   "ENSUSDT",
    "SPCXBUSDT",
-   "WIFUSDT",
+   "XPLUSDT",
    "CRCLBUSDT"
   ]
  }
